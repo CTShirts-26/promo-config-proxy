@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T12:13:26.571Z",
+  "generatedAt": "2026-11-30T12:14:51.577Z",
   "total": 36,
   "rules": [
     {
@@ -50978,7 +50978,7 @@
       },
       "countryEnabled": {
         "us": true,
-        "ca": false,
+        "ca": true,
         "au": true,
         "uk": false,
         "de": false,
