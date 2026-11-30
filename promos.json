@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T15:44:53.087Z",
+  "generatedAt": "2026-11-30T16:54:25.580Z",
   "total": 36,
   "rules": [
     {
@@ -49790,121 +49790,121 @@
         },
         "uk": {
           "bannerstrip": {
-            "line1": "20% Off Everything | Code: PRESENT",
+            "line1": "25% Off Everything | Code: PRESENT",
             "line2": "Today Only",
             "line3": "",
-            "line1EndsTonight": "20% Off Everything | Code: PRESENT",
+            "line1EndsTonight": "25% Off Everything | Code: PRESENT",
             "line2EndsTonight": "Today Only",
             "line3EndsTonight": "",
-            "line1Affiliate": "20% Off Everything | Code: EXTRA",
+            "line1Affiliate": "25% Off Everything | Code: EXTRA",
             "line2Affiliate": "Today Only",
             "line3Affiliate": "",
-            "line1AffiliateEndsTonight": "20% Off Everything | Code: EXTRA",
+            "line1AffiliateEndsTonight": "25% Off Everything | Code: EXTRA",
             "line2AffiliateEndsTonight": "Today Only",
             "line3AffiliateEndsTonight": ""
           },
           "tibText": {
-            "default": "20% OFF | CODE: PRESENT",
-            "endsTonight": "20% OFF | CODE: PRESENT",
-            "affiliate": "20% OFF | CODE: EXTRA",
-            "affiliateEndsTonight": "20% OFF | CODE: EXTRA"
+            "default": "25% OFF | CODE: PRESENT",
+            "endsTonight": "25% OFF | CODE: PRESENT",
+            "affiliate": "25% OFF | CODE: EXTRA",
+            "affiliateEndsTonight": "25% OFF | CODE: EXTRA"
           },
           "promoCallout": {
-            "default": "20% OFF | CODE: PRESENT",
+            "default": "25% OFF | CODE: PRESENT",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: EXTRA",
+            "affiliate": "25% OFF | CODE: EXTRA",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "20% OFF | CODE: PRESENT",
+            "default": "25% OFF | CODE: PRESENT",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: EXTRA",
+            "affiliate": "25% OFF | CODE: EXTRA",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "20% OFF | CODE: PRESENT",
+            "default": "25% OFF | CODE: PRESENT",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: EXTRA",
+            "affiliate": "25% OFF | CODE: EXTRA",
             "affiliateEndsTonight": ""
           }
         },
         "de": {
           "bannerstrip": {
-            "line1": "20 % Rabatt Auf Alles | Code: GABEN",
+            "line1": "25 % Rabatt Auf Alles | Code: GABEN",
             "line2": "Nur Heute",
             "line3": "Nur Heute",
-            "line1EndsTonight": "20 % Rabatt Auf Alles | Code: GABEN",
+            "line1EndsTonight": "25 % Rabatt Auf Alles | Code: GABEN",
             "line2EndsTonight": "Nur Heute",
             "line3EndsTonight": "Nur Heute",
-            "line1Affiliate": "20 % Rabatt Auf Alles | Code: JETZT",
+            "line1Affiliate": "25 % Rabatt Auf Alles | Code: JETZT",
             "line2Affiliate": "Nur Heute",
             "line3Affiliate": "Nur Heute",
-            "line1AffiliateEndsTonight": "20 % Rabatt Auf Alles | Code: JETZT",
+            "line1AffiliateEndsTonight": "25 % Rabatt Auf Alles | Code: JETZT",
             "line2AffiliateEndsTonight": "Nur Heute",
             "line3AffiliateEndsTonight": "Nur Heute"
           },
           "tibText": {
-            "default": "20 % RABATT | CODE: GABEN",
-            "endsTonight": "20 % RABATT | CODE: GABEN",
-            "affiliate": "20 % RABATT | CODE: JETZT",
-            "affiliateEndsTonight": "20 % RABATT | CODE: JETZT"
+            "default": "25 % RABATT | CODE: GABEN",
+            "endsTonight": "25 % RABATT | CODE: GABEN",
+            "affiliate": "25 % RABATT | CODE: JETZT",
+            "affiliateEndsTonight": "25 % RABATT | CODE: JETZT"
           },
           "promoCallout": {
-            "default": "20 % RABATT | CODE: GABEN",
+            "default": "25 % RABATT | CODE: GABEN",
             "endsTonight": "",
-            "affiliate": "20 % RABATT | CODE: JETZT",
+            "affiliate": "25 % RABATT | CODE: JETZT",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "20 % RABATT | CODE: GABEN",
+            "default": "25 % RABATT | CODE: GABEN",
             "endsTonight": "",
-            "affiliate": "20 % RABATT | CODE: JETZT",
+            "affiliate": "25 % RABATT | CODE: JETZT",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "20 % RABATT | CODE: GABEN",
+            "default": "25 % RABATT | CODE: GABEN",
             "endsTonight": "",
-            "affiliate": "20 % RABATT | CODE: JETZT",
+            "affiliate": "25 % RABATT | CODE: JETZT",
             "affiliateEndsTonight": ""
           }
         },
         "fr": {
           "bannerstrip": {
-            "line1": "20 % De Réduction Sur Tout | Code : PLAISIR",
+            "line1": "25 % De Réduction Sur Tout | Code : PLAISIR",
             "line2": "Aujourd'hui seulement",
             "line3": "Aujourd'hui seulement",
-            "line1EndsTonight": "20 % De Réduction Sur Tout | Code : PLAISIR",
+            "line1EndsTonight": "25 % De Réduction Sur Tout | Code : PLAISIR",
             "line2EndsTonight": "Aujourd'hui seulement",
             "line3EndsTonight": "Aujourd'hui seulement",
-            "line1Affiliate": "20 % De Réduction Sur Tout | Code : REGAL",
+            "line1Affiliate": "25 % De Réduction Sur Tout | Code : REGAL",
             "line2Affiliate": "Aujourd'hui seulement",
             "line3Affiliate": "Aujourd'hui seulement",
-            "line1AffiliateEndsTonight": "20 % De Réduction Sur Tout | Code : REGAL",
+            "line1AffiliateEndsTonight": "25 % De Réduction Sur Tout | Code : REGAL",
             "line2AffiliateEndsTonight": "Aujourd'hui seulement",
             "line3AffiliateEndsTonight": "Aujourd'hui seulement"
           },
           "tibText": {
-            "default": "20 % DE RÉDUCTION | CODE : PLAISIR",
-            "endsTonight": "20 % DE RÉDUCTION | CODE : PLAISIR",
-            "affiliate": "20 % DE RÉDUCTION | CODE : REGAL",
-            "affiliateEndsTonight": "20 % DE RÉDUCTION | CODE : REGAL"
+            "default": "25 % DE RÉDUCTION | CODE : PLAISIR",
+            "endsTonight": "25 % DE RÉDUCTION | CODE : PLAISIR",
+            "affiliate": "25 % DE RÉDUCTION | CODE : REGAL",
+            "affiliateEndsTonight": "25 % DE RÉDUCTION | CODE : REGAL"
           },
           "promoCallout": {
-            "default": "-20 % | Code : PLAISIR",
+            "default": "-25 % | Code : PLAISIR",
             "endsTonight": "",
-            "affiliate": "-20 % | Code : REGAL",
+            "affiliate": "-25 % | Code : REGAL",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "-20 % | Code : PLAISIR",
+            "default": "-25 % | Code : PLAISIR",
             "endsTonight": "",
-            "affiliate": "-20 % | Code : REGAL",
+            "affiliate": "-25 % | Code : REGAL",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "-20 % | Code : PLAISIR",
+            "default": "-25 % | Code : PLAISIR",
             "endsTonight": "",
-            "affiliate": "-20 % | Code : REGAL",
+            "affiliate": "-25 % | Code : REGAL",
             "affiliateEndsTonight": ""
           }
         },
