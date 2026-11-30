@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T11:06:01.216Z",
+  "generatedAt": "2026-11-30T12:12:18.214Z",
   "total": 36,
   "rules": [
     {
@@ -51078,19 +51078,19 @@
           "promoCallout": {
             "default": "25% OFF | CODE: GIFT",
             "endsTonight": "",
-            "affiliate": "",
+            "affiliate": "25% OFF | CODE: REWARD",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
             "default": "25% OFF | CODE: GIFT",
             "endsTonight": "",
-            "affiliate": "",
+            "affiliate": "25% OFF | CODE: REWARD",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
             "default": "25% OFF | CODE: GIFT",
             "endsTonight": "",
-            "affiliate": "",
+            "affiliate": "25% OFF | CODE: REWARD",
             "affiliateEndsTonight": ""
           }
         },
