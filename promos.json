@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T12:15:29.991Z",
+  "generatedAt": "2026-11-30T15:44:53.087Z",
   "total": 36,
   "rules": [
     {
@@ -49791,16 +49791,16 @@
         "uk": {
           "bannerstrip": {
             "line1": "20% Off Everything | Code: PRESENT",
-            "line2": "Limited Time Only",
+            "line2": "Today Only",
             "line3": "",
             "line1EndsTonight": "20% Off Everything | Code: PRESENT",
-            "line2EndsTonight": "Ends Tonight",
+            "line2EndsTonight": "Today Only",
             "line3EndsTonight": "",
             "line1Affiliate": "20% Off Everything | Code: EXTRA",
-            "line2Affiliate": "Limited Time Only",
+            "line2Affiliate": "Today Only",
             "line3Affiliate": "",
             "line1AffiliateEndsTonight": "20% Off Everything | Code: EXTRA",
-            "line2AffiliateEndsTonight": "Ends Tonight",
+            "line2AffiliateEndsTonight": "Today Only",
             "line3AffiliateEndsTonight": ""
           },
           "tibText": {
@@ -49831,17 +49831,17 @@
         "de": {
           "bannerstrip": {
             "line1": "20 % Rabatt Auf Alles | Code: GABEN",
-            "line2": "Nur Für Kurze Zeit",
-            "line3": "",
+            "line2": "Nur Heute",
+            "line3": "Nur Heute",
             "line1EndsTonight": "20 % Rabatt Auf Alles | Code: GABEN",
-            "line2EndsTonight": "Endet Heute Abend",
-            "line3EndsTonight": "",
+            "line2EndsTonight": "Nur Heute",
+            "line3EndsTonight": "Nur Heute",
             "line1Affiliate": "20 % Rabatt Auf Alles | Code: JETZT",
-            "line2Affiliate": "Nur Für Kurze Zeit",
-            "line3Affiliate": "",
+            "line2Affiliate": "Nur Heute",
+            "line3Affiliate": "Nur Heute",
             "line1AffiliateEndsTonight": "20 % Rabatt Auf Alles | Code: JETZT",
-            "line2AffiliateEndsTonight": "Endet Heute Abend",
-            "line3AffiliateEndsTonight": ""
+            "line2AffiliateEndsTonight": "Nur Heute",
+            "line3AffiliateEndsTonight": "Nur Heute"
           },
           "tibText": {
             "default": "20 % RABATT | CODE: GABEN",
@@ -49871,17 +49871,17 @@
         "fr": {
           "bannerstrip": {
             "line1": "20 % De Réduction Sur Tout | Code : PLAISIR",
-            "line2": "Offre à durée limitée",
-            "line3": "",
+            "line2": "Aujourd'hui seulement",
+            "line3": "Aujourd'hui seulement",
             "line1EndsTonight": "20 % De Réduction Sur Tout | Code : PLAISIR",
-            "line2EndsTonight": "Jusqu’à ce soir",
-            "line3EndsTonight": "",
+            "line2EndsTonight": "Aujourd'hui seulement",
+            "line3EndsTonight": "Aujourd'hui seulement",
             "line1Affiliate": "20 % De Réduction Sur Tout | Code : REGAL",
-            "line2Affiliate": "Offre à durée limitée",
-            "line3Affiliate": "",
+            "line2Affiliate": "Aujourd'hui seulement",
+            "line3Affiliate": "Aujourd'hui seulement",
             "line1AffiliateEndsTonight": "20 % De Réduction Sur Tout | Code : REGAL",
-            "line2AffiliateEndsTonight": "Jusqu’à ce soir",
-            "line3AffiliateEndsTonight": ""
+            "line2AffiliateEndsTonight": "Aujourd'hui seulement",
+            "line3AffiliateEndsTonight": "Aujourd'hui seulement"
           },
           "tibText": {
             "default": "20 % DE RÉDUCTION | CODE : PLAISIR",
