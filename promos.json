@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T12:12:18.214Z",
+  "generatedAt": "2026-11-30T12:13:26.571Z",
   "total": 36,
   "rules": [
     {
@@ -51178,7 +51178,7 @@
         },
         "au": {
           "bannerstrip": {
-            "line1": "20% Off Everything | Use Code: GIFTCT",
+            "line1": "20% Off Everything | Use Code: GIFTS",
             "line2": "Today Only",
             "line3": "",
             "line1EndsTonight": "",
@@ -51192,25 +51192,25 @@
             "line3AffiliateEndsTonight": ""
           },
           "tibText": {
-            "default": "20% OFF | USE CODE: GIFTCT",
+            "default": "20% OFF | USE CODE: GIFTS",
             "endsTonight": "",
             "affiliate": "20% OFF | USE CODE: FESTIVE",
             "affiliateEndsTonight": ""
           },
           "promoCallout": {
-            "default": "20% OFF | CODE: GIFTCT",
+            "default": "20% OFF | CODE: GIFTS",
             "endsTonight": "",
             "affiliate": "20% OFF | CODE: FESTIVE",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "20% OFF | CODE: GIFTCT",
+            "default": "20% OFF | CODE: GIFTS",
             "endsTonight": "",
             "affiliate": "20% OFF | CODE: FESTIVE",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "20% OFF | CODE: GIFTCT",
+            "default": "20% OFF | CODE: GIFTS",
             "endsTonight": "",
             "affiliate": "20% OFF | CODE: FESTIVE",
             "affiliateEndsTonight": ""
