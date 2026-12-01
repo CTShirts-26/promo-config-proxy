@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-01T11:50:18.867Z",
+  "generatedAt": "2026-12-01T12:03:01.150Z",
   "total": 36,
   "rules": [
     {
@@ -51683,7 +51683,7 @@
       "startUtc": "2026-12-07",
       "endUtc": "2026-12-11",
       "scope": {
-        "bannerstrip": true,
+        "bannerstrip": false,
         "tibText": true,
         "promoCallout": true,
         "plpCallout": true,
@@ -52831,51 +52831,51 @@
       "content": {
         "us": {
           "bannerstrip": {
-            "line1": "50% Off Shirts & Polos | Code: GIFT",
+            "line1": "50% Off Shirts & Polos",
             "line2": "+ 20% Off Everything Else",
             "line3": "Limited Time Only",
-            "line1EndsTonight": "50% Off Shirts & Polos | Code: GIFT",
+            "line1EndsTonight": "50% Off Shirts & Polos",
             "line2EndsTonight": "+ 20% Off Everything Else",
             "line3EndsTonight": "Ends Tonight",
-            "line1Affiliate": "50% Off Shirts & Polos | Code: REWARD",
+            "line1Affiliate": "50% Off Shirts & Polos",
             "line2Affiliate": "+ 20% Off Everything Else",
             "line3Affiliate": "Limited Time Only",
-            "line1AffiliateEndsTonight": "50% Off Shirts & Polos | Code: REWARD",
+            "line1AffiliateEndsTonight": "50% Off Shirts & Polos",
             "line2AffiliateEndsTonight": "+ 20% Off Everything Else",
             "line3AffiliateEndsTonight": "Ends Tonight"
           },
           "tibText": {
-            "default": "50% OFF | CODE: GIFT",
-            "endsTonight": "50% OFF | CODE: GIFT",
-            "affiliate": "50% OFF | CODE: REWARD",
-            "affiliateEndsTonight": "50% OFF | CODE: REWARD"
+            "default": "50% OFF",
+            "endsTonight": "50% OFF",
+            "affiliate": "50% OFF",
+            "affiliateEndsTonight": "50% OFF"
           },
           "promoCallout": {
-            "default": "50% OFF | CODE: GIFT",
+            "default": "50% OFF",
             "endsTonight": "",
-            "affiliate": "50% OFF | CODE: REWARD",
+            "affiliate": "50% OFF",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "50% OFF | CODE: GIFT",
+            "default": "50% OFF",
             "endsTonight": "",
-            "affiliate": "50% OFF | CODE: REWARD",
+            "affiliate": "50% OFF",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "50% OFF | CODE: GIFT",
+            "default": "50% OFF",
             "endsTonight": "",
-            "affiliate": "50% OFF | CODE: REWARD",
+            "affiliate": "50% OFF",
             "affiliateEndsTonight": ""
           }
         },
         "ca": {
           "en": {
             "bannerstrip": {
-              "line1": "50% Off Shirts & Polos | Code: GIFTCT",
+              "line1": "50% Off Shirts & Polos",
               "line2": "+ 20% Off Everything Else",
               "line3": "Limited Time Only",
-              "line1EndsTonight": "50% Off Shirts & Polos | Code: GIFTCT",
+              "line1EndsTonight": "50% Off Shirts & Polos",
               "line2EndsTonight": "+ 20% Off Everything Else",
               "line3EndsTonight": "Ends Tonight",
               "line1Affiliate": "",
@@ -52886,25 +52886,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "50% OFF | CODE: GIFTCT",
-              "endsTonight": "50% OFF | CODE: GIFTCT",
+              "default": "50% OFF",
+              "endsTonight": "50% OFF",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "50% OFF | CODE: GIFTCT",
+              "default": "50% OFF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "50% OFF | CODE: GIFTCT",
+              "default": "50% OFF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "50% OFF | CODE: GIFTCT",
+              "default": "50% OFF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -52912,10 +52912,10 @@
           },
           "fr": {
             "bannerstrip": {
-              "line1": "-50 % Sur Chemises Et Polos | Code : GIFTCT",
+              "line1": "",
               "line2": "+ 20 % De Réduction Sur Tout Le Reste",
               "line3": "Offre à durée limitée",
-              "line1EndsTonight": "-50 % Sur Chemises Et Polos | Code : GIFTCT",
+              "line1EndsTonight": "-50 % Sur Chemises Et Polos",
               "line2EndsTonight": "+ 20 % De Réduction Sur Tout Le Reste",
               "line3EndsTonight": "Jusqu’à ce soir",
               "line1Affiliate": "",
@@ -52926,25 +52926,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "-50 % | CODE : GIFTCT",
-              "endsTonight": "-50 % | CODE : GIFTCT",
+              "default": "-50 %",
+              "endsTonight": "-50 %",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "-50 % | CODE : GIFTCT",
+              "default": "-50 %",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "-50 % | CODE : GIFTCT",
+              "default": "-50 %",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "-50 % | CODE : GIFTCT",
+              "default": "-50 %",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -52953,41 +52953,41 @@
         },
         "au": {
           "bannerstrip": {
-            "line1": "50% Off Shirts & Polos | Use Code: GIFTS",
+            "line1": "",
             "line2": "+ 20% Off Everything Else",
             "line3": "Limited Time Only",
-            "line1EndsTonight": "50% Off Shirts & Polos | Use Code: GIFTS",
+            "line1EndsTonight": "50% Off Shirts & Polos",
             "line2EndsTonight": "+ 20% Off Everything Else",
             "line3EndsTonight": "Ends Tonight",
-            "line1Affiliate": "50% Off Shirts & Polos | Use Code: FESTIVE",
+            "line1Affiliate": "",
             "line2Affiliate": "+ 20% Off Everything Else",
             "line3Affiliate": "Limited Time Only",
-            "line1AffiliateEndsTonight": "50% Off Shirts & Polos | Use Code: FESTIVE",
+            "line1AffiliateEndsTonight": "50% Off Shirts & Polos",
             "line2AffiliateEndsTonight": "+ 20% Off Everything Else",
             "line3AffiliateEndsTonight": "Ends Tonight"
           },
           "tibText": {
-            "default": "50% OFF | USE CODE: GIFTS",
-            "endsTonight": "50% OFF | USE CODE: GIFTS",
-            "affiliate": "50% OFF | USE CODE: FESTIVE",
-            "affiliateEndsTonight": "50% OFF | USE CODE: FESTIVE"
+            "default": "50% OFF",
+            "endsTonight": "50% OFF",
+            "affiliate": "50% OFF",
+            "affiliateEndsTonight": "50% OFF"
           },
           "promoCallout": {
-            "default": "50% OFF | CODE: GIFTS",
+            "default": "50% OFF",
             "endsTonight": "",
-            "affiliate": "50% OFF | CODE: FESTIVE",
+            "affiliate": "50% OFF",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "50% OFF | CODE: GIFTS",
+            "default": "50% OFF",
             "endsTonight": "",
-            "affiliate": "50% OFF | CODE: FESTIVE",
+            "affiliate": "50% OFF",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "50% OFF | CODE: GIFTS",
+            "default": "50% OFF",
             "endsTonight": "",
-            "affiliate": "50% OFF | CODE: FESTIVE",
+            "affiliate": "50% OFF",
             "affiliateEndsTonight": ""
           }
         },
