@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T16:54:25.580Z",
+  "generatedAt": "2026-12-01T09:56:38.557Z",
   "total": 36,
   "rules": [
     {
@@ -30291,7 +30291,7 @@
       "ruleId": "Acquisition_Black_Friday_Non_Shirts",
       "category": "Acquisition_Black_Friday_Non_Shirts",
       "enabled": true,
-      "status": "LIVE",
+      "status": "EXPIRED",
       "startUtc": "2026-11-16",
       "endUtc": "2026-11-30",
       "scope": {
@@ -32331,7 +32331,7 @@
       "ruleId": "UK_Acquisition_Black_Friday_Non_Shirts",
       "category": "UK_Acquisition_Black_Friday_Non_Shirts",
       "enabled": true,
-      "status": "LIVE",
+      "status": "EXPIRED",
       "startUtc": "2026-11-16",
       "endUtc": "2026-11-30",
       "scope": {
@@ -33954,7 +33954,7 @@
       "ruleId": "US_Acquisition_Black_Friday_Non_Shirts",
       "category": "US_Acquisition_Black_Friday_Non_Shirts",
       "enabled": true,
-      "status": "LIVE",
+      "status": "EXPIRED",
       "startUtc": "2026-11-16",
       "endUtc": "2026-11-30",
       "scope": {
@@ -45147,7 +45147,7 @@
       "ruleId": "V3 Cyber Monday Shirts LTO",
       "category": "V2 Cyber Monday Shirts LTO",
       "enabled": true,
-      "status": "LIVE",
+      "status": "EXPIRED",
       "startUtc": "2026-11-29",
       "endUtc": "2026-11-30",
       "scope": {
@@ -47017,7 +47017,7 @@
       "ruleId": "V2 Cyber Monday Non Shirts LTO",
       "category": "V2 Cyber Monday Non Shirts LTO",
       "enabled": true,
-      "status": "LIVE",
+      "status": "EXPIRED",
       "startUtc": "2026-11-29",
       "endUtc": "2026-11-30",
       "scope": {
@@ -54490,51 +54490,51 @@
       "content": {
         "us": {
           "bannerstrip": {
-            "line1": "50% Off Shirts & Polos | Code: GIFT",
+            "line1": "50% Off Shirts & Polos",
             "line2": "+ 20% Off Everything Else",
             "line3": "Limited Time Only",
-            "line1EndsTonight": "50% Off Shirts & Polos | Code: GIFT",
+            "line1EndsTonight": "50% Off Shirts & Polos",
             "line2EndsTonight": "+ 20% Off Everything Else",
             "line3EndsTonight": "Ends Tonight",
-            "line1Affiliate": "50% Off Shirts & Polos | Code: REWARD",
+            "line1Affiliate": "50% Off Shirts & Polos",
             "line2Affiliate": "+ 20% Off Everything Else",
             "line3Affiliate": "Limited Time Only",
-            "line1AffiliateEndsTonight": "50% Off Shirts & Polos | Code: REWARD",
+            "line1AffiliateEndsTonight": "50% Off Shirts & Polos",
             "line2AffiliateEndsTonight": "+ 20% Off Everything Else",
             "line3AffiliateEndsTonight": "Ends Tonight"
           },
           "tibText": {
-            "default": "20% OFF | CODE: GIFT",
-            "endsTonight": "20% OFF | CODE: GIFT",
-            "affiliate": "20% OFF | CODE: REWARD",
-            "affiliateEndsTonight": "20% OFF | CODE: REWARD"
+            "default": "20% OFF",
+            "endsTonight": "20% OFF",
+            "affiliate": "20% OFF",
+            "affiliateEndsTonight": "20% OFF"
           },
           "promoCallout": {
-            "default": "20% OFF | CODE: GIFT",
+            "default": "20% OFF",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: REWARD",
+            "affiliate": "20% OFF",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "20% OFF | CODE: GIFT",
+            "default": "20% OFF",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: REWARD",
+            "affiliate": "20% OFF",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "20% OFF | CODE: GIFT",
+            "default": "20% OFF",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: REWARD",
+            "affiliate": "20% OFF",
             "affiliateEndsTonight": ""
           }
         },
         "ca": {
           "en": {
             "bannerstrip": {
-              "line1": "50% Off Shirts & Polos | Code: GIFTCT",
+              "line1": "50% Off Shirts & Polos",
               "line2": "+ 20% Off Everything Else",
               "line3": "Limited Time Only",
-              "line1EndsTonight": "50% Off Shirts & Polos | Code: GIFTCT",
+              "line1EndsTonight": "50% Off Shirts & Polos",
               "line2EndsTonight": "+ 20% Off Everything Else",
               "line3EndsTonight": "Ends Tonight",
               "line1Affiliate": "",
@@ -54545,25 +54545,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "20% OFF | CODE: GIFTCT",
-              "endsTonight": "20% OFF | CODE: GIFTCT",
+              "default": "20% OFF",
+              "endsTonight": "20% OFF",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "20% OFF | CODE: GIFTCT",
+              "default": "20% OFF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "20% OFF | CODE: GIFTCT",
+              "default": "20% OFF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "20% OFF | CODE: GIFTCT",
+              "default": "20% OFF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -54571,10 +54571,10 @@
           },
           "fr": {
             "bannerstrip": {
-              "line1": "-50 % Sur Chemises Et Polos | Code : GIFTCT",
+              "line1": "",
               "line2": "+ 20 % De Réduction Sur Tout Le Reste",
               "line3": "Offre à durée limitée",
-              "line1EndsTonight": "-50 % Sur Chemises Et Polos | Code : GIFTCT",
+              "line1EndsTonight": "-50 % Sur Chemises Et Polos",
               "line2EndsTonight": "+ 20 % De Réduction Sur Tout Le Reste",
               "line3EndsTonight": "Jusqu’à ce soir",
               "line1Affiliate": "",
@@ -54585,25 +54585,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "20 % DE RÉDUCTION | CODE : GIFTCT",
-              "endsTonight": "20 % DE RÉDUCTION | CODE : GIFTCT",
+              "default": "20 % DE RÉDUCTION",
+              "endsTonight": "20 % DE RÉDUCTION",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "20 % DE RÉDUCTION | CODE : GIFTCT",
+              "default": "20 % DE RÉDUCTION",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "20 % DE RÉDUCTION | CODE : GIFTCT",
+              "default": "20 % DE RÉDUCTION",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "20 % DE RÉDUCTION | CODE : GIFTCT",
+              "default": "20 % DE RÉDUCTION",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -54612,41 +54612,41 @@
         },
         "au": {
           "bannerstrip": {
-            "line1": "50% Off Shirts & Polos | Use Code: GIFTS",
+            "line1": "",
             "line2": "+ 20% Off Everything Else",
             "line3": "Limited Time Only",
-            "line1EndsTonight": "50% Off Shirts & Polos | Use Code: GIFTS",
+            "line1EndsTonight": "50% Off Shirts & Polos",
             "line2EndsTonight": "+ 20% Off Everything Else",
             "line3EndsTonight": "Ends Tonight",
-            "line1Affiliate": "50% Off Shirts & Polos | Use Code: FESTIVE",
+            "line1Affiliate": "",
             "line2Affiliate": "+ 20% Off Everything Else",
             "line3Affiliate": "Limited Time Only",
-            "line1AffiliateEndsTonight": "50% Off Shirts & Polos | Use Code: FESTIVE",
+            "line1AffiliateEndsTonight": "50% Off Shirts & Polos",
             "line2AffiliateEndsTonight": "+ 20% Off Everything Else",
             "line3AffiliateEndsTonight": "Ends Tonight"
           },
           "tibText": {
-            "default": "20% OFF | USE CODE: GIFTS",
-            "endsTonight": "20% OFF | USE CODE: GIFTS",
-            "affiliate": "20% OFF | USE CODE: FESTIVE",
-            "affiliateEndsTonight": "20% OFF | USE CODE: FESTIVE"
+            "default": "20% OFF",
+            "endsTonight": "20% OFF",
+            "affiliate": "20% OFF",
+            "affiliateEndsTonight": "20% OFF"
           },
           "promoCallout": {
-            "default": "20% OFF | CODE: GIFTS",
+            "default": "20% OFF",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: FESTIVE",
+            "affiliate": "20% OFF",
             "affiliateEndsTonight": ""
           },
           "plpCallout": {
-            "default": "20% OFF | CODE: GIFTS",
+            "default": "20% OFF",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: FESTIVE",
+            "affiliate": "20% OFF",
             "affiliateEndsTonight": ""
           },
           "pdpCallout": {
-            "default": "20% OFF | CODE: GIFTS",
+            "default": "20% OFF",
             "endsTonight": "",
-            "affiliate": "20% OFF | CODE: FESTIVE",
+            "affiliate": "20% OFF",
             "affiliateEndsTonight": ""
           }
         },
