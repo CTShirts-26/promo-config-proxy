@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-04T11:15:08.183Z",
+  "generatedAt": "2026-12-04T14:16:53.343Z",
   "total": 37,
   "rules": [
     {
@@ -52817,9 +52817,9 @@
       },
       "hideMultibuy": false,
       "hidePromoBox": {
-        "us": false,
+        "us": true,
         "ca": false,
-        "au": false,
+        "au": true,
         "uk": false,
         "de": false,
         "fr": false,
@@ -54476,9 +54476,9 @@
       },
       "hideMultibuy": false,
       "hidePromoBox": {
-        "us": false,
+        "us": true,
         "ca": false,
-        "au": false,
+        "au": true,
         "uk": false,
         "de": false,
         "fr": false,
