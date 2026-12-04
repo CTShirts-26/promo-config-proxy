@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-04T10:51:59.898Z",
+  "generatedAt": "2026-12-04T11:05:31.464Z",
   "total": 37,
   "rules": [
     {
@@ -57324,8 +57324,8 @@
               "line2": "Aujourd'hui Seulement",
               "line3": "Aujourd'hui Seulement",
               "line1EndsTonight": "20 % De Réduction Sur Tout | Code : CH20HF",
-              "line2EndsTonight": "Jusqu’à ce soir",
-              "line3EndsTonight": "Jusqu’à ce soir",
+              "line2EndsTonight": "Aujourd'hui Seulement",
+              "line3EndsTonight": "Aujourd'hui Seulement",
               "line1Affiliate": "",
               "line2Affiliate": "",
               "line3Affiliate": "",
@@ -57364,8 +57364,8 @@
               "line2": "Nur Heute",
               "line3": "Nur Heute",
               "line1EndsTonight": "20 % Rabatt Auf Alles | Code: CH20HF",
-              "line2EndsTonight": "Endet Heute Abend",
-              "line3EndsTonight": "Endet Heute Abend",
+              "line2EndsTonight": "Nur Heute",
+              "line3EndsTonight": "Nur Heute",
               "line1Affiliate": "",
               "line2Affiliate": "",
               "line3Affiliate": "",
