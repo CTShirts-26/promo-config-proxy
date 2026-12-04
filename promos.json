@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-04T11:05:31.464Z",
+  "generatedAt": "2026-12-04T11:15:08.183Z",
   "total": 37,
   "rules": [
     {
@@ -57284,7 +57284,7 @@
               "line2": "Today Only",
               "line3": "",
               "line1EndsTonight": "20% Off Everything | Code: CH20HF",
-              "line2EndsTonight": "Ends Tonight",
+              "line2EndsTonight": "Today Only",
               "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
@@ -57406,7 +57406,7 @@
               "line2": "Today Only",
               "line3": "",
               "line1EndsTonight": "20% Off Everything | Code: NL20HF",
-              "line2EndsTonight": "Ends Tonight",
+              "line2EndsTonight": "Today Only",
               "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
@@ -57446,7 +57446,7 @@
               "line2": "Today Only",
               "line3": "",
               "line1EndsTonight": "20% Off Everything | Code: NL20HF",
-              "line2EndsTonight": "Ends Tonight",
+              "line2EndsTonight": "Today Only",
               "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
@@ -57487,13 +57487,13 @@
             "line2": "Today Only",
             "line3": "",
             "line1EndsTonight": "20% Off Everything | Code: SAVE",
-            "line2EndsTonight": "Ends Tonight",
+            "line2EndsTonight": "Today Only",
             "line3EndsTonight": "",
             "line1Affiliate": "20% Off Everything | Code: VALUE",
             "line2Affiliate": "Today Only",
             "line3Affiliate": "",
             "line1AffiliateEndsTonight": "20% Off Everything | Code: VALUE",
-            "line2AffiliateEndsTonight": "Ends Tonight",
+            "line2AffiliateEndsTonight": "Today Only",
             "line3AffiliateEndsTonight": ""
           },
           "tibText": {
