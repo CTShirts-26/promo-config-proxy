@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-04T14:16:53.343Z",
+  "generatedAt": "2026-12-06T08:45:45.380Z",
   "total": 37,
   "rules": [
     {
@@ -48756,7 +48756,7 @@
       "ruleId": "Nikolaustag",
       "category": "Nikolaustag",
       "enabled": true,
-      "status": "LIVE",
+      "status": "EXPIRED",
       "startUtc": "2026-12-03",
       "endUtc": "2026-12-05",
       "scope": {
@@ -49533,7 +49533,7 @@
       "ruleId": "W19 One Day Promo UK DE FR",
       "category": "W19 One Day Promo UK DE FR",
       "enabled": true,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "startUtc": "2026-12-06",
       "endUtc": "2026-12-06",
       "scope": {
@@ -50965,7 +50965,7 @@
       "ruleId": "US/CA/AU Gifting",
       "category": "US/CA/AU Gifting",
       "enabled": true,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "startUtc": "2026-12-06",
       "endUtc": "2026-12-06",
       "scope": {
@@ -51063,7 +51063,7 @@
             "line2EndsTonight": "",
             "line3EndsTonight": "",
             "line1Affiliate": "25% Off Everything | Code: REWARD",
-            "line2Affiliate": "Limited Time Only",
+            "line2Affiliate": "Today Only",
             "line3Affiliate": "",
             "line1AffiliateEndsTonight": "",
             "line2AffiliateEndsTonight": "",
@@ -51185,7 +51185,7 @@
             "line2EndsTonight": "",
             "line3EndsTonight": "",
             "line1Affiliate": "20% Off Everything | Use Code: FESTIVE",
-            "line2Affiliate": "Limited Time Only",
+            "line2Affiliate": "Today Only",
             "line3Affiliate": "",
             "line1AffiliateEndsTonight": "",
             "line2AffiliateEndsTonight": "",
