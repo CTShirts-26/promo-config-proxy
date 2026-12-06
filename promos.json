@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-06T08:45:45.380Z",
+  "generatedAt": "2026-12-06T08:46:35.077Z",
   "total": 37,
   "rules": [
     {
@@ -57283,8 +57283,8 @@
               "line1": "20% Off Everything | Code: CH20HF",
               "line2": "Today Only",
               "line3": "",
-              "line1EndsTonight": "20% Off Everything | Code: CH20HF",
-              "line2EndsTonight": "Today Only",
+              "line1EndsTonight": "",
+              "line2EndsTonight": "",
               "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
@@ -57295,7 +57295,7 @@
             },
             "tibText": {
               "default": "20% OFF | CODE: CH20HF",
-              "endsTonight": "20% OFF | CODE: CH20HF",
+              "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
@@ -57323,9 +57323,9 @@
               "line1": "20 % De Réduction Sur Tout | Code: CH20HF",
               "line2": "Aujourd'hui Seulement",
               "line3": "Aujourd'hui Seulement",
-              "line1EndsTonight": "20 % De Réduction Sur Tout | Code : CH20HF",
-              "line2EndsTonight": "Aujourd'hui Seulement",
-              "line3EndsTonight": "Aujourd'hui Seulement",
+              "line1EndsTonight": "",
+              "line2EndsTonight": "",
+              "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
               "line3Affiliate": "",
@@ -57335,7 +57335,7 @@
             },
             "tibText": {
               "default": "20 % DE RÉDUCTION | CODE : CH20HF",
-              "endsTonight": "20 % DE RÉDUCTION | CODE : CH20HF",
+              "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
@@ -57363,9 +57363,9 @@
               "line1": "20 % Rabatt Auf Alles | Code: CH20HF",
               "line2": "Nur Heute",
               "line3": "Nur Heute",
-              "line1EndsTonight": "20 % Rabatt Auf Alles | Code: CH20HF",
-              "line2EndsTonight": "Nur Heute",
-              "line3EndsTonight": "Nur Heute",
+              "line1EndsTonight": "",
+              "line2EndsTonight": "",
+              "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
               "line3Affiliate": "",
@@ -57375,7 +57375,7 @@
             },
             "tibText": {
               "default": "20 % RABATT | CODE: CH20HF",
-              "endsTonight": "20 % RABATT | CODE: CH20HF",
+              "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
@@ -57405,8 +57405,8 @@
               "line1": "20% Off Everything | Code: NL20HF",
               "line2": "Today Only",
               "line3": "",
-              "line1EndsTonight": "20% Off Everything | Code: NL20HF",
-              "line2EndsTonight": "Today Only",
+              "line1EndsTonight": "",
+              "line2EndsTonight": "",
               "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
@@ -57417,7 +57417,7 @@
             },
             "tibText": {
               "default": "20% OFF | CODE: NL20HF",
-              "endsTonight": "20% OFF | CODE: NL20HF",
+              "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
@@ -57445,8 +57445,8 @@
               "line1": "20% Off Everything | Code: NL20HF",
               "line2": "Today Only",
               "line3": "",
-              "line1EndsTonight": "20% Off Everything | Code: NL20HF",
-              "line2EndsTonight": "Today Only",
+              "line1EndsTonight": "",
+              "line2EndsTonight": "",
               "line3EndsTonight": "",
               "line1Affiliate": "",
               "line2Affiliate": "",
@@ -57457,7 +57457,7 @@
             },
             "tibText": {
               "default": "20% OFF | CODE: NL20HF",
-              "endsTonight": "20% OFF | CODE: NL20HF",
+              "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
@@ -57486,8 +57486,8 @@
             "line1": "20% Off Everything | Code: SAVE",
             "line2": "Today Only",
             "line3": "",
-            "line1EndsTonight": "20% Off Everything | Code: SAVE",
-            "line2EndsTonight": "Today Only",
+            "line1EndsTonight": "",
+            "line2EndsTonight": "",
             "line3EndsTonight": "",
             "line1Affiliate": "20% Off Everything | Code: VALUE",
             "line2Affiliate": "Today Only",
@@ -57498,9 +57498,9 @@
           },
           "tibText": {
             "default": "20% OFF | CODE: SAVE",
-            "endsTonight": "20% OFF | CODE: SAVE",
+            "endsTonight": "",
             "affiliate": "20% OFF | CODE: VALUE",
-            "affiliateEndsTonight": "20% OFF | CODE: VALUE"
+            "affiliateEndsTonight": ""
           },
           "promoCallout": {
             "default": "20% OFF | CODE: SAVE",
