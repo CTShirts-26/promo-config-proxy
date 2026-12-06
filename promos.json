@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-06T08:46:35.077Z",
+  "generatedAt": "2026-12-06T08:59:41.836Z",
   "total": 37,
   "rules": [
     {
@@ -49832,16 +49832,16 @@
           "bannerstrip": {
             "line1": "25 % Rabatt Auf Alles | Code: GABEN",
             "line2": "Nur Heute",
-            "line3": "Nur Heute",
+            "line3": "",
             "line1EndsTonight": "25 % Rabatt Auf Alles | Code: GABEN",
             "line2EndsTonight": "Nur Heute",
-            "line3EndsTonight": "Nur Heute",
+            "line3EndsTonight": "",
             "line1Affiliate": "25 % Rabatt Auf Alles | Code: JETZT",
             "line2Affiliate": "Nur Heute",
-            "line3Affiliate": "Nur Heute",
+            "line3Affiliate": "",
             "line1AffiliateEndsTonight": "25 % Rabatt Auf Alles | Code: JETZT",
             "line2AffiliateEndsTonight": "Nur Heute",
-            "line3AffiliateEndsTonight": "Nur Heute"
+            "line3AffiliateEndsTonight": ""
           },
           "tibText": {
             "default": "25 % RABATT | CODE: GABEN",
@@ -49872,16 +49872,16 @@
           "bannerstrip": {
             "line1": "25 % De Réduction Sur Tout | Code : PLAISIR",
             "line2": "Aujourd'hui seulement",
-            "line3": "Aujourd'hui seulement",
+            "line3": "",
             "line1EndsTonight": "25 % De Réduction Sur Tout | Code : PLAISIR",
             "line2EndsTonight": "Aujourd'hui seulement",
-            "line3EndsTonight": "Aujourd'hui seulement",
+            "line3EndsTonight": "",
             "line1Affiliate": "25 % De Réduction Sur Tout | Code : REGAL",
             "line2Affiliate": "Aujourd'hui seulement",
-            "line3Affiliate": "Aujourd'hui seulement",
+            "line3Affiliate": "",
             "line1AffiliateEndsTonight": "25 % De Réduction Sur Tout | Code : REGAL",
             "line2AffiliateEndsTonight": "Aujourd'hui seulement",
-            "line3AffiliateEndsTonight": "Aujourd'hui seulement"
+            "line3AffiliateEndsTonight": ""
           },
           "tibText": {
             "default": "25 % DE RÉDUCTION | CODE : PLAISIR",
