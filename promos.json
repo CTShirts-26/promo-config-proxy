@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-14T16:29:28.883Z",
+  "generatedAt": "2026-12-14T16:37:44.575Z",
   "total": 26,
   "rules": [
     {
@@ -36252,7 +36252,7 @@
         "fr": false,
         "ch": true,
         "nl": true,
-        "eu": false,
+        "eu": true,
         "xbr": false
       },
       "targeting": {
@@ -38011,7 +38011,7 @@
         "fr": false,
         "ch": true,
         "nl": true,
-        "eu": false,
+        "eu": true,
         "xbr": false
       },
       "targeting": {
