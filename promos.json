@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-20T15:13:42.580Z",
+  "generatedAt": "2026-12-20T15:50:18.197Z",
   "total": 24,
   "rules": [
     {
@@ -38011,7 +38011,7 @@
         },
         "uk": {
           "bannerstrip": {
-            "line1": "Order now for Christmas – Standard Delivery upgraded to Express!",
+            "line1": "Order now for Christmas – Express delivery for the price of Standard",
             "line2": "",
             "line3": "",
             "line1EndsTonight": "",
