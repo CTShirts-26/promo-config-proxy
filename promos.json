@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T14:18:21.511Z",
+  "generatedAt": "2026-12-22T14:33:04.142Z",
   "total": 24,
   "rules": [
     {
@@ -31057,7 +31057,7 @@
           "black-friday-offres-chemises",
           "black-friday-hemden-angebote",
           "black-friday-shirts-deals",
-          "evening-shirts"
+          "shirts-evening"
         ],
         "excludedCategories": [],
         "showOnPdp": true,
@@ -32482,12 +32482,12 @@
           },
           "fr": {
             "bannerstrip": {
-              "line1": "3 Pour CHF 150 Chemises Ou Polos | Code: CHF3",
-              "line2": "Offre à durée limitée",
-              "line3": "",
-              "line1EndsTonight": "3 Pour CHF 150 Chemises Ou Polos | Code : CHF3",
-              "line2EndsTonight": "Jusqu’à ce soir",
-              "line3EndsTonight": "",
+              "line1": "3 Pour CHF 150 Chemises Ou Polos",
+              "line2": "+ 10 % Sur Tout Le Reste | Code : CHF3",
+              "line3": "Offre à durée limitée",
+              "line1EndsTonight": "3 Pour CHF 150 Chemises Ou Polos",
+              "line2EndsTonight": "+ 10 % Sur Tout Le Reste | Code : CHF3",
+              "line3EndsTonight": "Jusqu’à ce soir",
               "line1Affiliate": "",
               "line2Affiliate": "",
               "line3Affiliate": "",
@@ -32522,12 +32522,12 @@
           },
           "de": {
             "bannerstrip": {
-              "line1": "3 Für CHF 150 Hemden Oder Polos | Code: CHF3",
-              "line2": "Nur Für Kurze Zeit",
-              "line3": "",
-              "line1EndsTonight": "3 Für CHF 150 Hemden Oder Polos | Code: CHF3",
-              "line2EndsTonight": "Endet Heute Abend",
-              "line3EndsTonight": "",
+              "line1": "3 Für CHF 150 Hemden Oder Polos",
+              "line2": "+ 10 % Rabatt Auf Alles Andere | Code: CHF3",
+              "line3": "Nur Für Kurze Zeit",
+              "line1EndsTonight": "3 Für CHF 150 Hemden Oder Polos",
+              "line2EndsTonight": "+ 10 % Rabatt Auf Alles Andere | Code: CHF3",
+              "line3EndsTonight": "Endet Heute Abend",
               "line1Affiliate": "",
               "line2Affiliate": "",
               "line3Affiliate": "",
@@ -34533,7 +34533,7 @@
           "black-friday-offres-chemises",
           "black-friday-hemden-angebote",
           "black-friday-shirts-deals",
-          "evening-shirts"
+          "shirts-evening"
         ],
         "excludedCategories": [],
         "showOnPdp": true,
@@ -35877,18 +35877,18 @@
         },
         "fr": {
           "bannerstrip": {
-            "line1": "3 Pour 99 € Chemises Ou Polos | Code : BONAN99",
-            "line2": "Offre à durée limitée",
-            "line3": "",
-            "line1EndsTonight": "3 Pour 99 € Chemises Ou Polos | Code : BONAN99",
-            "line2EndsTonight": "Jusqu’à ce soir",
-            "line3EndsTonight": "",
-            "line1Affiliate": "3 Pour 99 € Chemises Ou Polos | Code : FETE",
-            "line2Affiliate": "Offre à durée limitée",
-            "line3Affiliate": "",
-            "line1AffiliateEndsTonight": "3 Pour 99 € Chemises Ou Polos | Code : FETE",
-            "line2AffiliateEndsTonight": "Jusqu’à ce soir",
-            "line3AffiliateEndsTonight": ""
+            "line1": "3 Pour 99 € Chemises Ou Polos",
+            "line2": "+ 10 % Sur Tout Le Reste | Code : BONAN99",
+            "line3": "Offre à durée limitée",
+            "line1EndsTonight": "3 Pour 99 € Chemises Ou Polos",
+            "line2EndsTonight": "+ 10 % Sur Tout Le Reste | Code : BONAN99",
+            "line3EndsTonight": "Jusqu’à ce soir",
+            "line1Affiliate": "3 Pour 99 € Chemises Ou Polos",
+            "line2Affiliate": "+ 10 % Sur Tout Le Reste | Code : FETE",
+            "line3Affiliate": "Offre à durée limitée",
+            "line1AffiliateEndsTonight": "3 Pour 99 € Chemises Ou Polos",
+            "line2AffiliateEndsTonight": "+ 10 % Sur Tout Le Reste | Code : FETE",
+            "line3AffiliateEndsTonight": "Jusqu’à ce soir"
           },
           "tibText": {
             "default": "3 POUR 99 € | CODE : BONAN99",
