@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T14:12:05.279Z",
+  "generatedAt": "2026-12-22T14:16:06.825Z",
   "total": 24,
   "rules": [
     {
@@ -30649,7 +30649,7 @@
         "ch": {
           "en": {
             "bannerstrip": {
-              "line1": "25% Off Everything | Code: CH20HF",
+              "line1": "25% Off Everything | Code: CH25HF",
               "line2": "Today Only",
               "line3": "",
               "line1EndsTonight": "",
@@ -30663,25 +30663,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "25% OFF | CODE: CH20HF",
+              "default": "25% OFF | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "25% OFF | CODE: CH20HF",
+              "default": "25% OFF | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "25% OFF | CODE: CH20HF",
+              "default": "25% OFF | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "25% OFF | CODE: CH20HF",
+              "default": "25% OFF | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -30689,7 +30689,7 @@
           },
           "fr": {
             "bannerstrip": {
-              "line1": "25 % De Réduction Sur Tout | Code: CH20HF",
+              "line1": "25 % De Réduction Sur Tout | Code: CH25HF",
               "line2": "Aujourd'hui Seulement",
               "line3": "Aujourd'hui Seulement",
               "line1EndsTonight": "",
@@ -30703,25 +30703,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "25 % DE RÉDUCTION | CODE : CH20HF",
+              "default": "25 % DE RÉDUCTION | CODE : CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "25 % DE RÉDUCTION | CODE: CH20HF",
+              "default": "25 % DE RÉDUCTION | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "25 % DE RÉDUCTION | CODE: CH20HF",
+              "default": "25 % DE RÉDUCTION | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "25 % DE RÉDUCTION | CODE: CH20HF",
+              "default": "25 % DE RÉDUCTION | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -30729,7 +30729,7 @@
           },
           "de": {
             "bannerstrip": {
-              "line1": "25 % Rabatt Auf Alles | Code: CH20HF",
+              "line1": "25 % Rabatt Auf Alles | Code: CH25HF",
               "line2": "Nur Heute",
               "line3": "Nur Heute",
               "line1EndsTonight": "",
@@ -30743,25 +30743,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "25 % RABATT | CODE: CH20HF",
+              "default": "25 % RABATT | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "25 % RABATT | CODE: CH20HF",
+              "default": "25 % RABATT | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "25 % RABATT | CODE: CH20HF",
+              "default": "25 % RABATT | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "25 % RABATT | CODE: CH20HF",
+              "default": "25 % RABATT | CODE: CH25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -30771,7 +30771,7 @@
         "nl": {
           "en": {
             "bannerstrip": {
-              "line1": "25% Off Everything | Code: NL20HF",
+              "line1": "25% Off Everything | Code: NL25HF",
               "line2": "Today Only",
               "line3": "",
               "line1EndsTonight": "",
@@ -30785,25 +30785,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
@@ -30811,7 +30811,7 @@
           },
           "nl": {
             "bannerstrip": {
-              "line1": "25% Off Everything | Code: NL20HF",
+              "line1": "25% Off Everything | Code: NL25HF",
               "line2": "Today Only",
               "line3": "",
               "line1EndsTonight": "",
@@ -30825,25 +30825,25 @@
               "line3AffiliateEndsTonight": ""
             },
             "tibText": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "promoCallout": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "plpCallout": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
             },
             "pdpCallout": {
-              "default": "25% OFF | CODE: NL20HF",
+              "default": "25% OFF | CODE: NL25HF",
               "endsTonight": "",
               "affiliate": "",
               "affiliateEndsTonight": ""
