@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T14:16:06.825Z",
+  "generatedAt": "2026-12-22T14:18:21.511Z",
   "total": 24,
   "rules": [
     {
@@ -32442,12 +32442,12 @@
         "ch": {
           "en": {
             "bannerstrip": {
-              "line1": "3 For Chf 150 Shirts Or Polos | Code: CHF3",
-              "line2": "Limited Time Only",
-              "line3": "",
-              "line1EndsTonight": "3 For Chf 150 Shirts Or Polos | Code: CHF3",
-              "line2EndsTonight": "Ends Tonight",
-              "line3EndsTonight": "",
+              "line1": "3 For CHF 150 Shirts Or Polos | Code: CHF3",
+              "line2": "+ 10% Off Everything Else | Code: CHF3",
+              "line3": "Limited Time Only",
+              "line1EndsTonight": "3 For CHF 150 Shirts Or Polos | Code: CHF3",
+              "line2EndsTonight": "+ 10% Off Everything Else | Code: CHF3",
+              "line3EndsTonight": "Ends Tonight",
               "line1Affiliate": "",
               "line2Affiliate": "",
               "line3Affiliate": "",
